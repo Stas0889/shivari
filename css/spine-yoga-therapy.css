@@ -1,0 +1,461 @@
+.spine-page {
+  color: var(--black);
+  background-color: var(--bg);
+}
+
+.spine-hero {
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+  position: relative;
+}
+
+.spine-hero-grid {
+  grid-column-gap: 4rem;
+  grid-row-gap: 3rem;
+  grid-template-rows: auto;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  display: grid;
+}
+
+.spine-hero-copy,
+.spine-copy-block,
+.spine-heading {
+  grid-row-gap: 1.2rem;
+  flex-flow: column;
+  align-items: flex-start;
+  display: flex;
+}
+
+.spine-heading {
+  text-align: center;
+  align-items: center;
+  max-width: 58rem;
+  margin: 0 auto 3.5rem;
+}
+
+.spine-kicker {
+  color: var(--orange-2);
+  letter-spacing: .13rem;
+  text-transform: uppercase;
+  font-family: Inter, Arial, sans-serif;
+  font-size: .82rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.spine-title {
+  color: var(--black);
+  letter-spacing: -.1rem;
+  max-width: 48rem;
+}
+
+.spine-hero-subtitle {
+  color: var(--black);
+  max-width: 39rem;
+  margin: 0;
+  font-family: Raleway, Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.18;
+}
+
+.spine-lead {
+  color: var(--grafit);
+  max-width: 42rem;
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 1.13rem;
+  line-height: 1.58;
+}
+
+.spine-quote {
+  color: var(--green-dark);
+  border-left: 2px solid rgba(217, 120, 52, .7);
+  max-width: 36rem;
+  margin: .2rem 0 0;
+  padding-left: 1.1rem;
+  font-family: Raleway, Arial, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.spine-quote.dark {
+  color: var(--black);
+  max-width: 44rem;
+  margin-top: 1rem;
+}
+
+.spine-meta-row {
+  grid-column-gap: .8rem;
+  grid-row-gap: .8rem;
+  flex-flow: wrap;
+  margin-top: .6rem;
+  display: flex;
+}
+
+.spine-meta-row span {
+  color: var(--grafit);
+  background: rgba(255, 255, 255, .72);
+  border: 1px solid rgba(74, 110, 66, .18);
+  border-radius: 999px;
+  padding: .65rem 1rem;
+  font-family: Inter, Arial, sans-serif;
+  font-size: .92rem;
+  line-height: 1;
+}
+
+.spine-actions {
+  grid-column-gap: 1.25rem;
+  flex-flow: wrap;
+  margin-top: 1rem;
+  display: flex;
+}
+
+.spine-dark-button {
+  color: var(--black);
+  border-color: rgba(43, 42, 40, .45);
+}
+
+.spine-hero-media {
+  border-radius: .63rem;
+  height: 45rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 1.2rem 3rem rgba(43, 42, 40, .14);
+}
+
+.spine-hero-img,
+.spine-image-card img,
+.spine-inline-img,
+.spine-gallery-stack img,
+.spine-venue-card img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.spine-hero-card {
+  color: var(--black);
+  background: rgba(255, 255, 255, .88);
+  border: 1px solid rgba(255, 255, 255, .5);
+  border-radius: .63rem;
+  flex-flow: column;
+  gap: .35rem;
+  min-width: 18rem;
+  padding: 1.15rem 1.3rem;
+  font-family: Inter, Arial, sans-serif;
+  display: flex;
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  box-shadow: 0 .8rem 2rem rgba(43, 42, 40, .14);
+}
+
+.spine-hero-card span {
+  color: var(--grafit);
+}
+
+.spine-section {
+  position: relative;
+}
+
+.spine-soft {
+  background: rgba(246, 254, 244, .58);
+}
+
+.spine-split,
+.spine-path-grid,
+.spine-schedule-grid,
+.spine-gallery-copy-grid,
+.spine-cert-grid,
+.spine-venue-card {
+  grid-column-gap: 4rem;
+  grid-row-gap: 3rem;
+  grid-template-rows: auto;
+  grid-template-columns: .95fr 1.05fr;
+  align-items: center;
+  display: grid;
+}
+
+.spine-image-card {
+  border-radius: .63rem;
+  height: 35rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 2.5rem rgba(43, 42, 40, .09);
+}
+
+.spine-principles-grid,
+.spine-outcomes-grid,
+.spine-modules-grid,
+.spine-packages-grid {
+  grid-column-gap: 1.25rem;
+  grid-row-gap: 1.25rem;
+  grid-template-rows: auto;
+  display: grid;
+}
+
+.spine-principles-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.spine-card,
+.spine-outcome,
+.spine-modules-grid article,
+.spine-packages-grid article {
+  background: var(--bg-card);
+  border: 1px solid rgba(74, 110, 66, .15);
+  border-radius: .63rem;
+  padding: 1.75rem;
+  box-shadow: 0 .75rem 2rem rgba(43, 42, 40, .05);
+}
+
+.spine-card span,
+.spine-outcome span,
+.spine-modules-grid span,
+.spine-packages-grid span {
+  color: rgba(217, 120, 52, .7);
+  font-family: Tenorsans, Arial, sans-serif;
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.spine-card h3,
+.spine-outcome h3,
+.spine-modules-grid h3,
+.spine-packages-grid h3,
+.spine-step h3,
+.spine-timeline h3,
+.spine-prop-list h3,
+.spine-cert-list h3,
+.spine-audience-grid h3 {
+  margin: 1rem 0 .7rem;
+  font-family: Raleway, Arial, sans-serif;
+  font-size: 1.28rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.spine-card p,
+.spine-outcome p,
+.spine-modules-grid p,
+.spine-packages-grid p,
+.spine-step p,
+.spine-timeline p,
+.spine-prop-list p,
+.spine-cert-list p,
+.spine-audience-grid li,
+.spine-package-note,
+.spine-collab {
+  color: var(--grafit);
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.spine-sticky-copy {
+  align-self: start;
+  position: sticky;
+  top: 7rem;
+}
+
+.spine-inline-img {
+  border-radius: .63rem;
+  height: 20rem;
+  margin-top: 1.6rem;
+  display: block;
+  overflow: hidden;
+}
+
+.spine-inline-img.wide {
+  height: 24rem;
+}
+
+.spine-steps,
+.spine-timeline,
+.spine-prop-list,
+.spine-cert-list {
+  grid-row-gap: 1rem;
+  flex-flow: column;
+  display: flex;
+}
+
+.spine-step,
+.spine-timeline div,
+.spine-prop-list div,
+.spine-cert-list div {
+  background: rgba(255, 255, 255, .72);
+  border: 1px solid rgba(74, 110, 66, .14);
+  border-radius: .63rem;
+  padding: 1.4rem 1.5rem;
+}
+
+.spine-step span,
+.spine-timeline time {
+  color: var(--orange-2);
+  font-family: Inter, Arial, sans-serif;
+  font-size: .86rem;
+  font-weight: 700;
+  letter-spacing: .04rem;
+  text-transform: uppercase;
+}
+
+.spine-dark-band {
+  background: #262d25;
+}
+
+.spine-dark-band .h2,
+.spine-heading.light .h2 {
+  color: #fffaf4;
+}
+
+.spine-audience-grid {
+  grid-column-gap: 1.25rem;
+  grid-row-gap: 1.25rem;
+  grid-template-columns: repeat(4, 1fr);
+  display: grid;
+}
+
+.spine-audience-grid article {
+  color: #fffaf4;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: .63rem;
+  padding: 1.6rem;
+}
+
+.spine-audience-grid h3 {
+  color: #fffaf4;
+  margin-top: 0;
+}
+
+.spine-audience-grid ul {
+  grid-row-gap: .55rem;
+  flex-flow: column;
+  margin: 0;
+  padding-left: 1.05rem;
+  display: flex;
+}
+
+.spine-audience-grid li {
+  color: rgba(255, 250, 244, .78);
+}
+
+.spine-outcomes-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.spine-outcome em {
+  color: var(--green-dark);
+  border-top: 1px solid rgba(74, 110, 66, .16);
+  margin-top: 1rem;
+  padding-top: 1rem;
+  font-family: Inter, Arial, sans-serif;
+  font-size: .95rem;
+  font-style: normal;
+  line-height: 1.45;
+  display: block;
+}
+
+.spine-schedule-section {
+  background: #f7eee9;
+}
+
+.spine-modules-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.spine-gallery-copy-grid {
+  grid-template-columns: 1.15fr .85fr;
+}
+
+.spine-gallery-stack {
+  grid-column-gap: 1rem;
+  grid-row-gap: 1rem;
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+}
+
+.spine-gallery-stack img {
+  border-radius: .63rem;
+  height: 18rem;
+  box-shadow: 0 .75rem 2rem rgba(43, 42, 40, .08);
+}
+
+.spine-gallery-stack img:first-child {
+  grid-row: span 2;
+  height: 37rem;
+}
+
+.spine-cert-section {
+  background: rgba(246, 254, 244, .58);
+}
+
+.spine-packages-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.spine-packages-grid article.recommended {
+  border-color: rgba(217, 120, 52, .55);
+  box-shadow: 0 1rem 2.4rem rgba(217, 120, 52, .11);
+}
+
+.spine-package-note {
+  text-align: center;
+  max-width: 48rem;
+  margin: 1.6rem auto 0;
+}
+
+.spine-venue-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(74, 110, 66, .14);
+  border-radius: .63rem;
+  grid-template-columns: 1fr .62fr;
+  padding: 2rem;
+  box-shadow: 0 1rem 2.5rem rgba(43, 42, 40, .07);
+}
+
+.spine-venue-card img {
+  border-radius: .5rem;
+  height: 30rem;
+}
+
+.spine-venue-card .btn-main {
+  margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 991px) {
+  .spine-hero-grid,
+  .spine-split,
+  .spine-path-grid,
+  .spine-schedule-grid,
+  .spine-gallery-copy-grid,
+  .spine-cert-grid,
+  .spine-venue-card {
+    grid-template-columns: 1fr;
+  }
+
+  .spine-principles-grid,
+  .spine-audience-grid,
+  .spine-modules-grid,
+  .spine-packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .spine-sticky-copy {
+    position: static;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .spine-principles-grid,
+  .spine-audience-grid,
+  .spine-outcomes-grid,
+  .spine-modules-grid,
+  .spine-packages-grid,
+  .spine-gallery-stack {
+    grid-template-columns: 1fr;
+  }
+}
